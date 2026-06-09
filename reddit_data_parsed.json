@@ -1,0 +1,248 @@
+{
+  "generated_at": "2026-06-09T07:05:54.806169+00:00",
+  "post_count": 0,
+  "error_count": 40,
+  "posts_by_pain_point": {},
+  "errors": [
+    {
+      "row": 2,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1rqmutx/kia_service_center_tried_to_charge_40k_for_a/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1rqmutx/kia_service_center_tried_to_charge_40k_for_a/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1rqmutx/kia_service_center_tried_to_charge_40k_for_a/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1rqmutx/kia_service_center_tried_to_charge_40k_for_a/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 3,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1ruhn3e/bill_invoice_review/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1ruhn3e/bill_invoice_review/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1ruhn3e/bill_invoice_review/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1ruhn3e/bill_invoice_review/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 4,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1qw70vs/polo_owner_handed_with_a_service_bill_of_137lakhs/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1qw70vs/polo_owner_handed_with_a_service_bill_of_137lakhs/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1qw70vs/polo_owner_handed_with_a_service_bill_of_137lakhs/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1qw70vs/polo_owner_handed_with_a_service_bill_of_137lakhs/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 5,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1580hpy/need_inputs_on_2nd_service_bill_quote/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1580hpy/need_inputs_on_2nd_service_bill_quote/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1580hpy/need_inputs_on_2nd_service_bill_quote/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1580hpy/need_inputs_on_2nd_service_bill_quote/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 6,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1ip8hg2/how_much_is_your_40000_km_service_bill_and_spare/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1ip8hg2/how_much_is_your_40000_km_service_bill_and_spare/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1ip8hg2/how_much_is_your_40000_km_service_bill_and_spare/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1ip8hg2/how_much_is_your_40000_km_service_bill_and_spare/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 7,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/14441r3/identify_extras_in_inflated_service_bill/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/14441r3/identify_extras_in_inflated_service_bill/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/14441r3/identify_extras_in_inflated_service_bill/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/14441r3/identify_extras_in_inflated_service_bill/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 8,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1ax0e1g/is_this_service_bill_reasonable_for_xuv_300/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1ax0e1g/is_this_service_bill_reasonable_for_xuv_300/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1ax0e1g/is_this_service_bill_reasonable_for_xuv_300/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1ax0e1g/is_this_service_bill_reasonable_for_xuv_300/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 9,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/16jyvi0/while_giving_your_car_to_auth_service_centre_have/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/16jyvi0/while_giving_your_car_to_auth_service_centre_have/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/16jyvi0/while_giving_your_car_to_auth_service_centre_have/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/16jyvi0/while_giving_your_car_to_auth_service_centre_have/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 10,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1hy0zl8/seltos_40km_service_bill_9600/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1hy0zl8/seltos_40km_service_bill_9600/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1hy0zl8/seltos_40km_service_bill_9600/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1hy0zl8/seltos_40km_service_bill_9600/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 11,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1gmg9so/regarding_difference_in_bill_amount_on_app_and/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1gmg9so/regarding_difference_in_bill_amount_on_app_and/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1gmg9so/regarding_difference_in_bill_amount_on_app_and/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1gmg9so/regarding_difference_in_bill_amount_on_app_and/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 12,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1jyc8lq/maruti_service_center_billing_queries/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1jyc8lq/maruti_service_center_billing_queries/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1jyc8lq/maruti_service_center_billing_queries/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1jyc8lq/maruti_service_center_billing_queries/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 13,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1jc2pfp/does_this_bill_seem_correct_for_i10_maintenance/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1jc2pfp/does_this_bill_seem_correct_for_i10_maintenance/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1jc2pfp/does_this_bill_seem_correct_for_i10_maintenance/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1jc2pfp/does_this_bill_seem_correct_for_i10_maintenance/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 14,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1hvsatd/tata_made_a_hefty_bill_of_17k_for_3_year_servicing/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1hvsatd/tata_made_a_hefty_bill_of_17k_for_3_year_servicing/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1hvsatd/tata_made_a_hefty_bill_of_17k_for_3_year_servicing/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1hvsatd/tata_made_a_hefty_bill_of_17k_for_3_year_servicing/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 15,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1lwkqj5/rs_104919_bill_for_hyundai_xcent/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1lwkqj5/rs_104919_bill_for_hyundai_xcent/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1lwkqj5/rs_104919_bill_for_hyundai_xcent/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1lwkqj5/rs_104919_bill_for_hyundai_xcent/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 16,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1qsryks/insurance_claim_how_to_deal_with_an_inflated_bill/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1qsryks/insurance_claim_how_to_deal_with_an_inflated_bill/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1qsryks/insurance_claim_how_to_deal_with_an_inflated_bill/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1qsryks/insurance_claim_how_to_deal_with_an_inflated_bill/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 17,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1maw6gv/the_little_query_about_my_car_bills/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1maw6gv/the_little_query_about_my_car_bills/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1maw6gv/the_little_query_about_my_car_bills/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1maw6gv/the_little_query_about_my_car_bills/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 18,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1olyoga/xuv_700_second_service/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1olyoga/xuv_700_second_service/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1olyoga/xuv_700_second_service/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1olyoga/xuv_700_second_service/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 19,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1p7r199/my_car_was_returned_in_this_state/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1p7r199/my_car_was_returned_in_this_state/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1p7r199/my_car_was_returned_in_this_state/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1p7r199/my_car_was_returned_in_this_state/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 20,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1pljiod/survived_a_cheat_attempt_at_maruti_arena_service/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1pljiod/survived_a_cheat_attempt_at_maruti_arena_service/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1pljiod/survived_a_cheat_attempt_at_maruti_arena_service/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1pljiod/survived_a_cheat_attempt_at_maruti_arena_service/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 21,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1c2eypb/baleno_1st_paid_service_cost_rs_8993/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1c2eypb/baleno_1st_paid_service_cost_rs_8993/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1c2eypb/baleno_1st_paid_service_cost_rs_8993/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1c2eypb/baleno_1st_paid_service_cost_rs_8993/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 22,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1nex14m/audi_billed_me_60k_just_for_accident_estimation/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1nex14m/audi_billed_me_60k_just_for_accident_estimation/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1nex14m/audi_billed_me_60k_just_for_accident_estimation/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1nex14m/audi_billed_me_60k_just_for_accident_estimation/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 23,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1mk1zew/ford_figo_hit_with_a_29k_service_bill/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1mk1zew/ford_figo_hit_with_a_29k_service_bill/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1mk1zew/ford_figo_hit_with_a_29k_service_bill/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1mk1zew/ford_figo_hit_with_a_29k_service_bill/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 24,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1jwiucm/this_is_for_people_asking_for_proof_about_the/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1jwiucm/this_is_for_people_asking_for_proof_about_the/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1jwiucm/this_is_for_people_asking_for_proof_about_the/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1jwiucm/this_is_for_people_asking_for_proof_about_the/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 25,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1tiwn9p/a_routine_50k_service_almost_cost_my_life_the/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1tiwn9p/a_routine_50k_service_almost_cost_my_life_the/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1tiwn9p/a_routine_50k_service_almost_cost_my_life_the/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1tiwn9p/a_routine_50k_service_almost_cost_my_life_the/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 26,
+      "post_link": "https://www.reddit.com/r/carIndia/comments/1h6w0dd/lowest_standard_of_service_in_india_tata_35_k/",
+      "json_url": "https://www.reddit.com/r/carIndia/comments/1h6w0dd/lowest_standard_of_service_in_india_tata_35_k/.json",
+      "error": "https://www.reddit.com/r/carIndia/comments/1h6w0dd/lowest_standard_of_service_in_india_tata_35_k/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/carIndia/comments/1h6w0dd/lowest_standard_of_service_in_india_tata_35_k/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 27,
+      "post_link": "https://www.reddit.com/r/carIndia/comments/1b1di1t/corruption_in_car_service_industry/",
+      "json_url": "https://www.reddit.com/r/carIndia/comments/1b1di1t/corruption_in_car_service_industry/.json",
+      "error": "https://www.reddit.com/r/carIndia/comments/1b1di1t/corruption_in_car_service_industry/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/carIndia/comments/1b1di1t/corruption_in_car_service_industry/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 28,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/193vapf/getting_car_serviced_feels_like_a_scam/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/193vapf/getting_car_serviced_feels_like_a_scam/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/193vapf/getting_car_serviced_feels_like_a_scam/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/193vapf/getting_car_serviced_feels_like_a_scam/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 29,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1pm5z52/mileage_and_fuel_dropped_like_crazy_after_going/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1pm5z52/mileage_and_fuel_dropped_like_crazy_after_going/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1pm5z52/mileage_and_fuel_dropped_like_crazy_after_going/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1pm5z52/mileage_and_fuel_dropped_like_crazy_after_going/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 30,
+      "post_link": "https://www.reddit.com/r/Triumph400/comments/1pmbrmr/service_is_very_bad_in_india_especially_chennai/",
+      "json_url": "https://www.reddit.com/r/Triumph400/comments/1pmbrmr/service_is_very_bad_in_india_especially_chennai/.json",
+      "error": "https://www.reddit.com/r/Triumph400/comments/1pmbrmr/service_is_very_bad_in_india_especially_chennai/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/Triumph400/comments/1pmbrmr/service_is_very_bad_in_india_especially_chennai/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 31,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1jwl25f/what_is_the_single_biggest_issue_around_car/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1jwl25f/what_is_the_single_biggest_issue_around_car/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1jwl25f/what_is_the_single_biggest_issue_around_car/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1jwl25f/what_is_the_single_biggest_issue_around_car/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 32,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1fki0xb/ruined_my_car_during_service/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1fki0xb/ruined_my_car_during_service/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1fki0xb/ruined_my_car_during_service/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1fki0xb/ruined_my_car_during_service/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 33,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1dy5lfb/getting_charged_rs_10000_for_service_of_my_car/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1dy5lfb/getting_charged_rs_10000_for_service_of_my_car/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1dy5lfb/getting_charged_rs_10000_for_service_of_my_car/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1dy5lfb/getting_charged_rs_10000_for_service_of_my_car/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 34,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/14kzqkd/fellow_car_owners_of_india_when_was_your_cars/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/14kzqkd/fellow_car_owners_of_india_when_was_your_cars/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/14kzqkd/fellow_car_owners_of_india_when_was_your_cars/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/14kzqkd/fellow_car_owners_of_india_when_was_your_cars/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 35,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1t520i6/volkswagen_indias_authorised_service_centre/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1t520i6/volkswagen_indias_authorised_service_centre/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1t520i6/volkswagen_indias_authorised_service_centre/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1t520i6/volkswagen_indias_authorised_service_centre/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 36,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1dasayi/please_protect_ourselves_from_unethical_and/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1dasayi/please_protect_ourselves_from_unethical_and/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1dasayi/please_protect_ourselves_from_unethical_and/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1dasayi/please_protect_ourselves_from_unethical_and/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 37,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1bxids1/service_center_in_india_getting_worst/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1bxids1/service_center_in_india_getting_worst/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1bxids1/service_center_in_india_getting_worst/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1bxids1/service_center_in_india_getting_worst/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 38,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1ktf5a3/popular_hyundai_service_experience_gone_wrong_new/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1ktf5a3/popular_hyundai_service_experience_gone_wrong_new/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1ktf5a3/popular_hyundai_service_experience_gone_wrong_new/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1ktf5a3/popular_hyundai_service_experience_gone_wrong_new/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 39,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1q0ad63/uninsured_car_burnt_down_after_service_centre/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1q0ad63/uninsured_car_burnt_down_after_service_centre/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1q0ad63/uninsured_car_burnt_down_after_service_centre/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1q0ad63/uninsured_car_burnt_down_after_service_centre/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 40,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1sxtdb4/car_service_asking_11000/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1sxtdb4/car_service_asking_11000/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1sxtdb4/car_service_asking_11000/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1sxtdb4/car_service_asking_11000/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    },
+    {
+      "row": 41,
+      "post_link": "https://www.reddit.com/r/CarsIndia/comments/1kjzfka/is_mahindra_after_sale_service_bad/",
+      "json_url": "https://www.reddit.com/r/CarsIndia/comments/1kjzfka/is_mahindra_after_sale_service_bad/.json",
+      "error": "https://www.reddit.com/r/CarsIndia/comments/1kjzfka/is_mahindra_after_sale_service_bad/.json?raw_json=1&limit=500: HTTP 403; https://old.reddit.com/r/CarsIndia/comments/1kjzfka/is_mahindra_after_sale_service_bad/.json?raw_json=1&limit=500: HTTP 403. Reddit blocked public JSON access. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use OAuth."
+    }
+  ]
+}
